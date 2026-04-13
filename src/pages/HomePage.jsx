@@ -473,35 +473,36 @@ const HomePage = () => {
         </section>
 
         {/* Cultural Context Section (Bento Grid Style) */}
-        <section id='gallery' className="bg-surface-container-low py-32 px-8 overflow-hidden relative">
+        <section id='gallery' className="bg-surface-container-low py-20 md:py-32 px-4 md:px-8 overflow-hidden relative">
           <div className="max-w-7xl mx-auto">
-            <div className="grid grid-cols-1 md:grid-cols-4 grid-rows-2 gap-4 h-[800px] md:h-[600px]">
-              <div className="md:col-span-2 md:row-span-2 p-12 rounded-xl border border-secondary/10 flex flex-col justify-end relative overflow-hidden group">
+            <div className="grid grid-cols-1 md:grid-cols-4 gap-4 md:auto-rows-[280px]">
+              <div className="md:col-span-2 md:row-span-2 p-6 md:p-12 min-h-[360px] md:min-h-0 rounded-xl border border-secondary/10 flex flex-col justify-end relative overflow-hidden group">
                 <img
                   className="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                   data-alt="උණුසුම් ගෘහ පසුබිමක කිරිබත්, කැවුම් සහ පහන් සමඟ සැරසූ ශ්‍රී ලාංකික අවුරුදු මේසයක්"
                   src={image3}
                 />
+                <div className="absolute inset-0 bg-linear-to-t from-black/70 via-black/35 to-transparent"></div>
                 <div className="relative z-10">
-                  <h3 className="font-headline italic text-3xl mb-4 text-secondary">ආහාර පිසීම</h3>
-                  <p className="font-body text-sm leading-relaxed text-on-surface/70 max-w-md">
+                  <h3 className="font-headline italic text-2xl md:text-3xl mb-3 md:mb-4 text-secondary">ආහාර පිසීම</h3>
+                  <p className="font-body text-xs md:text-sm leading-relaxed text-on-surface/80 max-w-md">
                     රක්ත වර්ණ වස්ත්‍රාභරණයෙන් සැරසී දකුණු දිශාව බලා ලිප් බැඳ ගිනි මොළවා කිරිබත්, කැවිලි වර්ගයක්, දීකිරි සහ විළඳ පිළියෙල කර ගැනීම මැනවි.
                   </p>
                 </div>
               </div>
-              <div className="md:col-span-2 bg-surface-container-highest p-8 rounded-xl border border-secondary/10 flex items-center gap-8 group">
-                <div className="w-50 h-50 rounded-lg overflow-hidden relative">
+              <div className="md:col-span-2 min-h-[280px] md:min-h-0 bg-surface-container-highest p-5 md:p-8 rounded-xl border border-secondary/10 flex flex-col sm:flex-row items-start sm:items-center gap-5 md:gap-8 group">
+                <div className="w-full sm:w-40 md:w-50 h-44 sm:h-40 md:h-50 rounded-lg overflow-hidden relative shrink-0">
                   <img
                     className="absolute inset-0 w-full h-full object-cover  group-hover:grayscale-0 transition-all duration-500"
                     data-alt="සිංහල අලුත් අවුරුදු උත්සවයේ සම්ප්‍රදායික පොල්තෙල් පහනක් දැල්වීමේ සමීප දර්ශනය"
                     src={image2}
                   />
                 </div>
-                <div className="flex-1">
-                  <h4 className="font-headline italic text-xl mb-2">පූජනීය චාරිත්‍ර</h4>
-                  <p className="font-body text-xs text-on-surface/60">ලිප ගිනි මොළවීමේ සිට පළමු ආහාර වේල දක්වා, සෑම ක්‍රියාවක්ම නැකත් සමඟ ගැළපේ.</p>
+                <div className="flex-1 w-full">
+                  <h4 className="font-headline italic text-lg md:text-xl mb-2">පූජනීය චාරිත්‍ර</h4>
+                  <p className="font-body text-sm text-on-surface/70">ලිප ගිනි මොළවීමේ සිට පළමු ආහාර වේල දක්වා, සෑම ක්‍රියාවක්ම නැකත් සමඟ ගැළපේ.</p>
                 </div>
-                <div className="w-50 h-50 rounded-lg overflow-hidden border border-secondary/20 hidden md:block">
+                <div className="w-full sm:w-40 md:w-50 h-44 sm:h-40 md:h-50 rounded-lg overflow-hidden border border-secondary/20 hidden lg:block shrink-0">
                   <img
                     src={image5}
                     alt="අවුරුදු උත්සව රූපය"
@@ -509,21 +510,23 @@ const HomePage = () => {
                   />
                 </div>
               </div>
-              <div className="bg-surface p-8 rounded-xl border border-secondary/10 flex flex-col justify-center text-center group relative overflow-hidden">
+              <div className="min-h-[240px] md:min-h-0 bg-surface p-6 md:p-8 rounded-xl border border-secondary/10 flex flex-col justify-end text-left group relative overflow-hidden">
                 <img
                   src={image1}
                   alt="අවුරුදු පසුබිම"
                   className="absolute inset-0 w-full h-full object-cover"
                 />
-                
+                <div className="absolute inset-0 bg-linear-to-t from-black/65 via-black/25 to-transparent"></div>
+                <p className="relative z-10 font-label text-[11px] tracking-[0.2em] uppercase text-secondary/95">අවුරුදු උත්සව අලංකාරය</p>
               </div>
-              <div className="p-8 rounded-xl flex flex-col justify-center text-on-secondary group hover:bg-secondary/90 transition-colors cursor-pointer relative overflow-hidden">
+              <div className="min-h-[240px] md:min-h-0 p-6 md:p-8 rounded-xl flex flex-col justify-end text-on-secondary group transition-colors relative overflow-hidden">
                 <img
                   src={image4}
                   alt="සම්ප්‍රදාය මාර්ගෝපදේශ රූපය"
                   className="absolute inset-0 w-full h-full object-cover"
                 />
-              
+                <div className="absolute inset-0 bg-linear-to-t from-[#120722]/75 via-[#120722]/35 to-transparent"></div>
+                <p className="relative z-10 font-label text-[11px] tracking-[0.2em] uppercase text-secondary/95">සම්ප්‍රදාය මාර්ගෝපදේශ</p>
               </div>
             </div>
           </div>
