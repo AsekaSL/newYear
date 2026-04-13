@@ -268,8 +268,8 @@ const HomePage = () => {
 
         {/* TopAppBar */}
         <header className="w-full absolute top-0 z-50 bg-transparent">
-          <nav className="flex justify-between items-center px-8 py-6 max-w-7xl mx-auto">
-            <a href="https://growdigitally.lk/" target="_blank" rel="noopener noreferrer">
+          <nav className="flex justify-between items-center px-1 md:px-4 py-6 max-w-7xl mx-auto">
+            <a href="https://growdigitally.lk/" target="_blank" rel="noopener noreferrer" >
               <img src={logo} alt="Nakath Logo" className="w-50" />
             </a>
             <div className="hidden md:flex space-x-12">
@@ -283,7 +283,7 @@ const HomePage = () => {
                 ඡායාරූප
               </a>
             </div>
-            <div className="flex space-x-6 text-[#e9c349]">
+            <div className="flex space-x-6 text-[#e9c349] mx-5 lg:mx-1">
               <div className="md:text-2xl text-[18px] font-serif text-[#e9c349] drop-shadow-sm italic">නැකත් වේලාවන් 2026</div>
             </div>
           </nav>
